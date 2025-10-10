@@ -43,3 +43,5 @@ def test_homework():
     assert count.loc["AIRLINES"] == 1
     assert count.loc["ANALYTICS MODEL"] == 10
     assert count.loc["Analytics Application"] == 9
+    
+
